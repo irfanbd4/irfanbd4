@@ -24,7 +24,7 @@ I have a diverse skill set that enables me to handle various aspects of software
 Feel free to reach out to me for collaboration, mentorship, or just a friendly chat!
 
 - **Email:** irfanbd386@gmail.com
-- **LinkedIn:** [Md Irfan Hossain](https://www.linkedin.com/in/md-irfan-hossain)
+- **LinkedIn:** [Md Irfan Hossain](https://www.linkedin.com/in/irfanx)
 - **Telegram:** [irfanbd2](https://t.me/Irfanbd2)
 
 ## 💡 Quote
